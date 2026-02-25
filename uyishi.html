@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 50px;
+        }
+        .rozi{
+            width: 150px;
+            height: 50px;
+            border: none;
+            background-color: green;
+            border-radius: 20px;
+        }
+        .norozi{
+            width: 150px;
+            height: 50px;
+            border: none;
+            background-color: red;
+            border-radius: 20px;
+        }
+        .rozi-soni{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 150px;
+            height: 50px;
+            border: none;
+            background-color: green;
+            border-radius: 20px;
+        }
+        .norozi-soni{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 150px;
+            height: 50px;
+            border: none;
+            background-color: red;
+            border-radius: 20px;
+        }
+    </style>
+</head>
+<body>
+    <button class="rozi">roziman</button>
+    <p class="rozi-soni"></p>
+    <button class="norozi">noroziman</button>
+    <p class="norozi-soni"></p>
+    <script>
+    let sorovnoma = {
+        rozi: 0,
+        norozi: 0
+    }
+    const elRozi = document.querySelector(".rozi")
+    const elRoziSoni = document.querySelector(".rozi-soni")
+    elRozi.addEventListener("click", function(){
+        sorovnoma.rozi++
+        elRoziSoni.innerHTML = "Rozilar soni => " + sorovnoma.rozi
+    })
+    const elNorozi = document.querySelector(".norozi")
+    const elNoroziSoni = document.querySelector(".norozi-soni")
+    elNorozi.addEventListener("click", function(){
+        sorovnoma.norozi++
+        elNoroziSoni.innerHTML = "Norozilar soni => " + sorovnoma.norozi
+    })
+    </script>
+</body>
+</html>

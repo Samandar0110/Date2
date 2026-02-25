@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" class="js-form">
+        <label for="">kenglik : <input type="text" class="js-kenglik"></label><hr>
+        <label for="">uzunlik : <input type="text" class="js-uzunlik"></label><hr>
+        <label for="">balandlik : <input type="text" class="js-balandlik"></label><hr>
+        <button type="submit">Jonatish</button>
+    </form>
+    <script>
+        const elForm = document.querySelector(".js-form")
+        const elKenglik = document.querySelector(".js-kenglik")
+        const elUzunlik = document.querySelector(".js-uzunlik")
+        const elBalandlik = document.querySelector(".js-balandlik")
+        let value
+
+        elForm.addEventListener("submit", function(evt){
+            evt.preventDefault()
+            let kub = {
+                kenglik: elKenglik.value,
+                uzunlik: elUzunlik.value,
+                balandlik: elBalandlik.value
+            }
+        console.log(kub)
+
+        console.log(kub.tenglik * kub.balandlik * kub.uzunlik)
+        })
+
+    </script>
+</body>
+</html>
